@@ -1,11 +1,7 @@
-# Little Lemon Restaurant
-
-Little Lemon is a responsive restaurant website built with React as part of the Meta Front-End Developer Capstone Project. The website showcases the restaurant's menu, special dishes, customer testimonials, and restaurant information. It also includes a table reservation page with a user-friendly interface. Built using React, JavaScript, HTML, and CSS.
-
 <div align="center">
 
 # Little Lemon Restaurant
-
+Little Lemon is a responsive restaurant website built with React as part of the Meta Front-End Developer Capstone Project. The website showcases the restaurant's menu, special dishes, customer testimonials, and restaurant information. It also includes a table reservation page with a user-friendly interface. Built using React, JavaScript, HTML, and CSS.
 ## A Front-End Restaurant App.
 
 ![React](https://img.shields.io/badge/React-2026-20232A?style=for-the-badge&logo=react)
