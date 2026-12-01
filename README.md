@@ -1,6 +1,6 @@
-# Getting Started with Create React App
+# Little Lemon Restaurant
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Little Lemon is a responsive restaurant website built with React as part of the Meta Front-End Developer Capstone Project. The website showcases the restaurant's menu, special dishes, customer testimonials, and restaurant information. It also includes a table reservation page with a user-friendly interface. Built using React, JavaScript, HTML, and CSS.
 
 ## Available Scripts
 
