@@ -1,173 +1,201 @@
+
 import { useState } from "react";
-import { Link } from "react-router-dom";
-export default function ReservationForm(props) {
+
+export default function BookingForm(props) {
   const [fName, setFName] = useState("");
   const [lName, setLName] = useState("");
   const [email, setEmail] = useState("");
   const [tel, setTel] = useState("");
   const [people, setPeople] = useState(1);
   const [date, setDate] = useState("");
+  const [selectedTime, setSelectedTime] = useState("");
   const [occasion, setOccasion] = useState("");
   const [preferences, setPreferences] = useState("");
   const [comments, setComments] = useState("");
 
-  const [finalTime, setFinalTime] = useState(
-    props.availableTimes.map((times) => <option>{times}</option>)
-  );
-
   function handleDateChange(e) {
-    setDate(e.target.value);
+    const selectedDate = e.target.value;
 
-    var stringify = e.target.value;
-    const date = new Date(stringify);
+    setDate(selectedDate);
 
-    props.updateTimes(date);
+    const dateObject = new Date(selectedDate);
 
-    setFinalTime(props.availableTimes.map((times) => <option>{times}</option>));
+    props.updateTimes(dateObject);
   }
 
-  return (
-    <form className="reservation-form">
-      <div>
-        <label htmlFor="fName">First Name</label> <br></br>
+  function handleSubmit(e) {
+    e.preventDefault();
+
+    const reservation = {
+      fName,
+      lName,
+      email,
+      tel,
+      people,
+      date,
+      time: selectedTime,
+      occasion,
+      preferences,
+      comments,
+    };
+
+    console.log("Reservation submitted:", reservation);
+  }
+
+ 
+return (
+  <section className="booking-section">
+    <div className="booking-heading">
+      <h2>Book Your Table</h2>
+      <p>Make your reservation and enjoy a wonderful dining experience.</p>
+    </div>
+
+    <form className="booking-form-card" onSubmit={handleSubmit}>
+
+      <div className="booking-field">
+        <label htmlFor="fName">First Name</label>
         <input
           type="text"
           id="fName"
-          placeholder="First Name"
+          placeholder="Enter your first name"
           required
           minLength={2}
           maxLength={50}
           value={fName}
           onChange={(e) => setFName(e.target.value)}
-        ></input>
+        />
       </div>
 
-      <div>
-        <label htmlFor="lName">Last Name</label> <br></br>
+      <div className="booking-field">
+        <label htmlFor="lName">Last Name</label>
         <input
           type="text"
           id="lName"
-          placeholder="Last Name"
+          placeholder="Enter your last name"
           minLength={2}
           maxLength={50}
           value={lName}
           onChange={(e) => setLName(e.target.value)}
-        ></input>
+        />
       </div>
 
-      <div>
-        <label htmlFor="email">Email</label> <br></br>
+      <div className="booking-field">
+        <label htmlFor="email">Email Address</label>
         <input
           type="email"
           id="email"
-          placeholder="Email"
-          value={email}
+          placeholder="Enter your email"
           required
           minLength={4}
           maxLength={200}
+          value={email}
           onChange={(e) => setEmail(e.target.value)}
-        ></input>
+        />
       </div>
 
-      <div>
-        <label htmlFor="phonenum">Phone Number</label> <br></br>
+      <div className="booking-field">
+        <label htmlFor="phonenum">Phone Number</label>
         <input
           type="tel"
           id="phonenum"
-          placeholder="(xxx)-xxx-xxxx"
-          value={tel}
+          placeholder="Enter your phone number"
           required
           minLength={10}
           maxLength={25}
+          value={tel}
           onChange={(e) => setTel(e.target.value)}
-        ></input>
+        />
       </div>
 
-      <div>
-        <label htmlFor="people">Number of People</label> <br></br>
+      <div className="booking-field">
+        <label htmlFor="people">Number of Guests</label>
         <input
           type="number"
           id="people"
-          placeholder="Number of People"
-          value={people}
-          required
           min={1}
           max={100}
+          required
+          value={people}
           onChange={(e) => setPeople(e.target.value)}
-        ></input>
+        />
       </div>
 
-      <div>
-        <label htmlFor="date">Select Date</label> <br></br>
+      <div className="booking-field">
+        <label htmlFor="date">Reservation Date</label>
         <input
           type="date"
           id="date"
           required
           value={date}
           onChange={handleDateChange}
-        ></input>
+        />
       </div>
 
-      <div>
-        <label htmlFor="time">Select Time</label> <br></br>
-        <select id="time" required>
-          {finalTime}
+      <div className="booking-field">
+        <label htmlFor="time">Reservation Time</label>
+        <select
+          id="time"
+          required
+          value={selectedTime}
+          onChange={(e) => setSelectedTime(e.target.value)}
+        >
+          <option value="">Select a time</option>
+          {props.availableTimes.map((time) => (
+            <option key={time} value={time}>{time}</option>
+          ))}
         </select>
       </div>
 
-      <div>
-        <label htmlFor="occasion">Occasion</label> <br></br>
+      <div className="booking-field">
+        <label htmlFor="occasion">Occasion</label>
         <select
           id="occasion"
           value={occasion}
           onChange={(e) => setOccasion(e.target.value)}
         >
-          <option>None</option>
-          <option>Birthday</option>
-          <option>Anniversary</option>
-          <option>Engagement</option>
-          <option>Other</option>
+          <option value="">Select an occasion</option>
+          <option value="Birthday">Birthday</option>
+          <option value="Anniversary">Anniversary</option>
+          <option value="Engagement">Engagement</option>
+          <option value="Other">Other</option>
         </select>
       </div>
 
-      <div>
-        <label htmlFor="preferences">Seating preferences</label> <br></br>
+      <div className="booking-field">
+        <label htmlFor="preferences">Seating Preferences</label>
         <select
           id="preferences"
           value={preferences}
           onChange={(e) => setPreferences(e.target.value)}
         >
-          <option>None</option>
-          <option>Indoors</option>
-          <option>Outdoor (Patio)</option>
-          <option>Outdoor (Sidewalk)</option>
+          <option value="">No preference</option>
+          <option value="Indoors">Indoors</option>
+          <option value="Outdoor (Patio)">Outdoor (Patio)</option>
+          <option value="Outdoor (Sidewalk)">Outdoor (Sidewalk)</option>
         </select>
       </div>
 
-      <div>
-        <label htmlFor="comments">Additional Comments</label> <br></br>
+      <div className="booking-field booking-comments">
+        <label htmlFor="comments">Additional Comments</label>
         <textarea
           id="comments"
-          rows={8}
-          cols={50}
-          placeholder="Additional Comments"
+          rows={5}
+          placeholder="Any special requests?"
           value={comments}
           onChange={(e) => setComments(e.target.value)}
-        ></textarea>
+        />
       </div>
 
-      <div>
-        <br></br>
-        <small>
-          <p>
-            Note: You cannot edit your reservation after submission. Please
-            double-check your answer before submitting your reservation request.
-          </p>
-        </small>
-        <Link className="action-button" to="/confirmation">
-          Book Table
-        </Link>
+      <div className="booking-submit">
+        <p>
+          Please double-check your reservation details before submitting.
+        </p>
+        <button type="submit" className="action-button">
+          Book Your Table
+        </button>
       </div>
+
     </form>
-  );
+  </section>
+);
 }
