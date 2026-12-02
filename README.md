@@ -10,21 +10,21 @@
 &#x20; \<img src="[https://img.shields.io/badge/REACT_RESPONSIVE_CAROUSEL-FFFFFF?style=for-the-badge&logoColor=black](https://img.shields.io/badge/REACT_RESPONSIVE_CAROUSEL-FFFFFF?style=for-the-badge\&logoColor=black)" alt="React Responsive Carousel" />
 \</p>
 
-<p align="center"> 
+<p align="center">
     <br />&#10023;
-    <a href="#Quick-Start">Quick Start</a>   &#10023;    
+    <a href="#Quick-Start">Quick Start</a>   &#10023;
     <a href="https://https://github.com/MohamedEsse/little-lemon/issues">Report Bug</a>   &#10023;
     <a href="#Contact">Author</a>&#10023;
   </p>
-  
+
   <h3 align="center"><a href="https://github.com/MohamedEsse/little-lemon-02.vercel.app/"><strong>« Try the demo here »</strong></a></h3>
 
-  <p align="center"> 
+  <p align="center">
     Little Lemon Restaurant, a family run Mediterranean restaurant located in Chicago, Illinois. Please come and enjoy our wide selection of authentic Mediterranean cuisine!
   </p>
-  
+
   ![little-lemon-restaurant-mockup](https://user-images.githubusercontent.com/52236473/221524124-f2ba25d6-4dd9-442f-9405-70f6a55da839.png)
-  
+
 <br />
 
 ## Pages
