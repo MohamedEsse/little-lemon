@@ -19,6 +19,7 @@ export default function BookingPage() {
   return (
     <>
       <Heading />
+
       <BookingForm
         availableTimes={availableTimes}
         updateTimes={dispatch}
