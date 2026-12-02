@@ -38,6 +38,32 @@
 - Login
   <br />
 
+## Glimpses
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="screenshots/homepage.png" alt="Homepage" width="100%" />
+    </td>
+    <td width="50%">
+      <img src="screenshots/aboutpage.png" alt="About Page" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="screenshots/booking.png" alt="Booking Page" width="100%" />
+    </td>
+    <td width="50%">
+      <img src="screenshots/login.png" alt="Login Page" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="screenshots/footer.png" alt="Footer" width="100%" />
+    </td>
+  </tr>
+</table>
+
 
 ## Quick Start
 
