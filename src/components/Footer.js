@@ -35,9 +35,9 @@ export default function Footer() {
         <div className="footer-column">
           <h2 className="footer-header">Contact</h2>
           <ul className="footer-links">
-            <li>2395 Maldove Way,</li>
-            <li>Chicago Illinois</li>
-            <li className="footer-space">(629)-243-6827</li>
+            <li>Meldova Way,</li>
+            <li>Chicago, IL 60601</li>
+            <li className="footer-space"> (212) 555-0199</li>
             <li>
               <a href="mailto:info@littlelemon.com">
                 info@littlelemon.com
@@ -60,6 +60,12 @@ export default function Footer() {
               <a href="https://www.instagram.com/littlelemonmoon/"
                 target="_blank" rel="noreferrer">
                 Instagram
+              </a>
+            </li>
+            <li>
+              <a href="https://twitter.com/LittleLemonMoon"
+                target="_blank" rel="noreferrer">
+                Twitter
               </a>
             </li>
           </ul>
