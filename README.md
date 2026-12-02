@@ -4,7 +4,7 @@
 
 \<p align="center">   Built with React as part of the Meta Front-End Developer Capstone Project. \</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" /> \</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" alt="React" />   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript" />   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5" />   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3" /> \</p>
 
 ---
 
@@ -30,25 +30,25 @@ The project focuses on building reusable React components, implementing navigati
 
 ## 🖥️ Screenshots
 
-\<!-- Website screenshots here -->
-
-
-## 🖥️ Screenshots
-
 ### Homepage
-![Homepage](screenshots/homepage.png)
+
+\<p align="center">   \<img src="screenshots/homepage.png" alt="Little Lemon Homepage" width="100%" /> \</p>
 
 ### About Page
-![About Page](screenshots/about.png)
+
+\<p align="center">   \<img src="screenshots/about.png" alt="Little Lemon About Page" width="100%" /> \</p>
 
 ### Reservations Page
-![Reservations](screenshots/reservations.png)
+
+\<p align="center">   \<img src="screenshots/reservations.png" alt="Little Lemon Reservations Page" width="100%" /> \</p>
 
 ### Menu Page
-![Menu](screenshots/menu.png)
+
+\<p align="center">   \<img src="screenshots/menu.png" alt="Little Lemon Menu Page" width="100%" /> \</p>
+
 ## 🛠️ Technologies & Tools
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=react,js,html,css,git,github,vscode](https://skillicons.dev/icons?i=react,js,html,css,git,github,vscode)" /> \</p>
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=react,js,html,css,git,github,vscode](https://skillicons.dev/icons?i=react,js,html,css,git,github,vscode)" alt="Technologies and tools" /> \</p>
 
 | Technology   | Purpose                         |
 | ------------ | ------------------------------- |
@@ -67,17 +67,20 @@ The project focuses on building reusable React components, implementing navigati
 little-lemon/
 │
 ├── public/
+├── screenshots/
+│   ├── homepage.png
+│   ├── about.png
+│   ├── reservations.png
+│   └── menu.png
 │
 ├── src/
 │   ├── assets/
-│   │
 │   ├── components/
 │   │   ├── pages/
 │   │   ├── sections/
 │   │   ├── Footer.js
 │   │   ├── Navbar.js
 │   │   └── Routing.js
-│   │
 │   ├── App.js
 │   ├── App.css
 │   └── index.js
@@ -114,7 +117,7 @@ npm install
 npm start
 ```
 
-**5. Open in your browser**
+**5. Open your browser**
 
 ```text
 http://localhost:3000
@@ -138,7 +141,7 @@ Through this project, I practiced:
 
 Front-End Developer
 
-\<p align="left">   \<a href="[https://github.com/MohamedEsse](https://github.com/MohamedEsse)">     \<img src="[https://img.shields.io/badge/GitHub-MohamedEsse-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-MohamedEsse-181717?style=for-the-badge\&logo=github)" />   \</a> \</p>
+\<p align="center">   \<a href="[https://github.com/MohamedEsse](https://github.com/MohamedEsse)">     \<img src="[https://img.shields.io/badge/GitHub-MohamedEsse-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-MohamedEsse-181717?style=for-the-badge\&logo=github)" alt="GitHub Profile" />   \</a> \</p>
 
 ## 🎓 Acknowledgements
 
