@@ -1,30 +1,32 @@
-# \<p align="center">Little Lemon Restaurant\</p>
+<h1 align="center">Little Lemon Restaurant</h1>
 
-\<h2 align="center">A Front-end Restaurant App.\</h2>
+<h2 align="center">A Front-end Restaurant App.</h2>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/REACT-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" alt="React" />
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5" />
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-5799DB?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-5799DB?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3" />
-&#x20; \<img src="[https://img.shields.io/badge/JAVASCRIPT-292929?style=for-the-badge&logo=javascript&logoColor=F7DF1E](https://img.shields.io/badge/JAVASCRIPT-292929?style=for-the-badge\&logo=javascript\&logoColor=F7DF1E)" alt="JavaScript" />
-&#x20; \<img src="[https://img.shields.io/badge/REACT_RESPONSIVE_CAROUSEL-FFFFFF?style=for-the-badge&logoColor=black](https://img.shields.io/badge/REACT_RESPONSIVE_CAROUSEL-FFFFFF?style=for-the-badge\&logoColor=black)" alt="React Responsive Carousel" />
-\</p>
+<br />
+<p align="center">
+    <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="Reactjs" />
+    <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+    <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+    <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="Javascript" />
+    <img src="https://img.shields.io/badge/React Responsive Carousel-FFFFFF?style=for-the-badge&logo=react-responsive-carousel&logoColor=000000" alt="React Responsive Carousel" />
+</p>
 
-\<p align="center">
-&#x20; ✧ \<a href="#quick-start">Quick Start\</a> ✧
-&#x20; \<a href="[https://github.com/MohamedEsse/little-lemon/issues](https://github.com/MohamedEsse/little-lemon/issues)">Report Bug\</a> ✧
-&#x20; \<a href="#author">Author\</a> ✧
-\</p>
+<p align="center"> 
+    <br />&#10023;
+    <a href="#Quick-Start">Quick Start</a>   &#10023;    
+    <a href="https://github.com/sumit-sharma-02/little-lemon-restaurant/issues">Report Bug</a>   &#10023;
+    <a href="#Contact">Author</a>&#10023;
+  </p>
+  
+  <h3 align="center"><a href="https://little-lemon-restaurant-sumit-sharma-02.vercel.app/"><strong>« Try the demo here »</strong></a></h3>
 
-\<p align="center">
-&#x20; \<a href="#pages">\<strong>Explore the Pages\</strong>\</a>
-\</p>
-
-\<p align="center">
-&#x20; Little Lemon Restaurant is a family-owned Mediterranean restaurant website developed as part of the Meta Front-End Developer Capstone Project. Explore our restaurant, discover our delicious Mediterranean dishes, and reserve your table!
-\</p>
-
----
+  <p align="center"> 
+    Little Lemon Restaurant, a family run Mediterranean restaurant located in Chicago, Illinois. Please come and enjoy our wide selection of authentic Mediterranean cuisine!
+  </p>
+  
+  ![little-lemon-restaurant-mockup](https://user-images.githubusercontent.com/52236473/221524124-f2ba25d6-4dd9-442f-9405-70f6a55da839.png)
+  
+<br />
 
 ## Pages
 
@@ -34,86 +36,45 @@
 - Reservations
 - Order
 - Login
+  <br />
 
-## Features
+## Glimpses:
 
-- Responsive design for desktop and mobile devices.
-- Navigation using React Router.
-- Restaurant information and special dishes.
-- Customer testimonials with a responsive carousel.
-- Table reservation form.
-- Reusable React components.
-
-## Glimpses
-
-\<p align="center">   \<img src="screenshots/homepage.png" alt="Little Lemon Homepage" width="100%" /> \</p>
-
-\<p align="center">   \<img src="screenshots/about.png" alt="About Page" width="100%" /> \</p>
-
-\<p align="center">   \<img src="screenshots/reservations.png" alt="Reservations Page" width="100%" /> \</p>
-
-\<p align="center">   \<img src="screenshots/menu.png" alt="Menu Page" width="100%" /> \</p>
+<table>
+  <tr>
+    <td><img src="https://user-images.githubusercontent.com/52236473/221521518-95e917a5-aa55-44b9-92c3-6196b1298754.png" alt="home-page-1" /></td>
+    <td><img src="https://user-images.githubusercontent.com/52236473/221521710-9db219e2-5baa-49ff-8f20-cbee0480e9a4.png" alt="home-page-2" /></td>
+  </tr>
+  <tr>
+    <td><img src="https://user-images.githubusercontent.com/52236473/221522208-82114c4a-4993-4edf-83b9-05eb6b995407.png" alt="reservation-1" /></td>
+    <td><img src="https://user-images.githubusercontent.com/52236473/221522269-f805ba25-cca3-4ff6-9e9b-724e2b9b6725.png" alt="reservation-2" /></td>
+  </tr>
+</table>
 
 ## Quick Start
 
-Clone the repository:
-
-```bash
-git clone https://github.com/MohamedEsse/little-lemon.git
+```shell
+$ git clone https://github.com/sumit-sharma-02/little-lemon-restaurant.git
+$ cd little-lemon-restaurant
+$ npm install
 ```
 
-Navigate to the project directory:
+### Launch the app
 
-```bash
-cd little-lemon
+Use the following command to run the app in your localhost.
+
 ```
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-Start the application:
-
-```bash
 npm start
 ```
 
-Open your browser:
+## Contact
 
-```text
-http://localhost:3000
-```
+If you want to contact me, you can reach me through below handles.
 
-## Technologies Used
+[![linkedin](https://img.shields.io/badge/Sumit_Sharma-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sumitsharma002/)
+[![Github](https://img.shields.io/badge/Sumit_Sharma-20232A?style=for-the-badge&logo=Github&logoColor=white)](https://github.com/sumit-sharma-02/)
 
-- React.js
-- JavaScript
-- HTML5
-- CSS3
-- React Router
-- React Responsive Carousel
-- Git and GitHub
+## Show your support
 
-## Author
+Give it a ⭐️ if you like it.
 
-**Mohamed Esse**
-
-Front-End Developer
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/MohamedEsse](https://github.com/MohamedEsse)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-MohamedEsse-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-MohamedEsse-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
-&#x20; \</a>
-\</p>
-
-## Show Your Support
-
-If you like this project, please consider giving it a ⭐ on GitHub.
-
----
-
-\<p align="center">
-&#x20; Made with ❤️ using React
-\</p>
