@@ -12,7 +12,7 @@ export default function Routing() {
       <Route path="/" element={<Homepage />} />
 
       <Route path="/about" element={<About />} />
-
+      
       <Route path="/reservations" element={<Reservation />} />
 
       <Route path="/order" element={<Order />} />
