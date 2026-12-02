@@ -1,14 +1,22 @@
+
 import HeroImage from "../../../assets/food/food4.webp";
+
 export default function Heading() {
   return (
-    <header className="reserve-table">
+    <header className="about-hero">
       <img
-        className="header-reserve"
+        className="about-hero-image"
         src={HeroImage}
-        alt="Little Lemon Ingredients"
-      ></img>
-      <div className="reserve-header-text">
-        <h1>About us</h1>
+        alt="Fresh Mediterranean ingredients"
+      />
+
+      <div className="about-hero-content">
+        <span>WELCOME TO LITTLE LEMON</span>
+        <h1>Our Story</h1>
+        <p>
+          Fresh ingredients, Mediterranean flavors,
+          and a passion for bringing people together.
+        </p>
       </div>
     </header>
   );
