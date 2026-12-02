@@ -1,83 +1,153 @@
-<div align="center">
+# 🍋 Little Lemon Restaurant
 
-# Little Lemon Restaurant
-Little Lemon is a responsive restaurant website built with React as part of the Meta Front-End Developer Capstone Project. The website showcases the restaurant's menu, special dishes, customer testimonials, and restaurant information. It also includes a table reservation page with a user-friendly interface. Built using React, JavaScript, HTML, and CSS.
-## A Front-End Restaurant App.
+\<h3 align="center">A Modern & Responsive Restaurant Website\</h3>
 
-![React](https://img.shields.io/badge/React-2026-20232A?style=for-the-badge&logo=react)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white)
+\<p align="center">   Built with React as part of the Meta Front-End Developer Capstone Project. \</p>
 
-✧ [Quick Start](#-quick-start) ✧
-[Report Bug](https://github.com/MohamedEsse/little-lemon/issues) ✧
-[Author](https://github.com/MohamedEsse) ✧
+\<p align="center">   \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" /> \</p>
 
-<br/>
+---
 
-</div>
-In the project directory, you can run:
+## 📌 About The Project
 
-### `npm start`
+**Little Lemon** is a modern, responsive restaurant website inspired by Mediterranean cuisine. This project was developed as part of the **Meta Front-End Developer Professional Certificate** on Coursera.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+The website provides visitors with an engaging experience where they can explore the restaurant, discover special dishes, learn about its story, and reserve a table.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+The project focuses on building reusable React components, implementing navigation with React Router, and creating a responsive user interface.
 
-### `npm test`
+## ✨ Features
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **Home Page:** Introduces the restaurant and highlights special dishes.
+- **About Page:** Shares the restaurant's story and background.
+- **Menu:** Displays the restaurant's menu.
+- **Reservations:** Provides a form for booking a table.
+- **Order Page:** Dedicated page for food ordering.
+- **Login Page:** User login interface.
+- **Testimonials:** Displays customer feedback and ratings.
+- **Responsive Design:** Optimized for desktop and mobile devices.
+- **Navigation:** Easy navigation between website pages.
 
-### `npm run build`
+## 🖥️ Screenshots
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+\<!-- Website screenshots here -->
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🖥️ Screenshots
 
-### `npm run eject`
+### Homepage
+![Homepage](screenshots/homepage.png)
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### About Page
+![About Page](screenshots/about.png)
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Reservations Page
+![Reservations](screenshots/reservations.png)
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Menu Page
+![Menu](screenshots/menu.png)
+## 🛠️ Technologies & Tools
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=react,js,html,css,git,github,vscode](https://skillicons.dev/icons?i=react,js,html,css,git,github,vscode)" /> \</p>
 
-## Learn More
+| Technology   | Purpose                         |
+| ------------ | ------------------------------- |
+| React.js     | Building reusable UI components |
+| JavaScript   | Website functionality           |
+| HTML5        | Website structure               |
+| CSS3         | Styling and responsive design   |
+| React Router | Page navigation                 |
+| Git          | Version control                 |
+| GitHub       | Source code hosting             |
+| VS Code      | Code editor                     |
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 📂 Project Structure
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```text
+little-lemon/
+│
+├── public/
+│
+├── src/
+│   ├── assets/
+│   │
+│   ├── components/
+│   │   ├── pages/
+│   │   ├── sections/
+│   │   ├── Footer.js
+│   │   ├── Navbar.js
+│   │   └── Routing.js
+│   │
+│   ├── App.js
+│   ├── App.css
+│   └── index.js
+│
+├── package.json
+└── README.md
+```
 
-### Code Splitting
+## ⚙️ Installation & Setup
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Follow these steps to run the project locally.
 
-### Analyzing the Bundle Size
+**1. Clone the repository**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```bash
+git clone https://github.com/MohamedEsse/little-lemon.git
+```
 
-### Making a Progressive Web App
+**2. Navigate to the project directory**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```bash
+cd little-lemon
+```
 
-### Advanced Configuration
+**3. Install dependencies**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+```bash
+npm install
+```
 
-### Deployment
+**4. Start the development server**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+```bash
+npm start
+```
 
-### `npm run build` fails to minify
+**5. Open in your browser**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```text
+http://localhost:3000
+```
+
+## 🎯 Learning Objectives
+
+Through this project, I practiced:
+
+- Developing React applications.
+- Creating reusable functional components.
+- Managing data using props and React Hooks.
+- Implementing client-side routing.
+- Building responsive layouts with CSS.
+- Organizing project files and components.
+- Using Git and GitHub for version control.
+
+## 👨‍💻 Author
+
+**Mohamed Esse**
+
+Front-End Developer
+
+\<p align="left">   \<a href="[https://github.com/MohamedEsse](https://github.com/MohamedEsse)">     \<img src="[https://img.shields.io/badge/GitHub-MohamedEsse-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-MohamedEsse-181717?style=for-the-badge\&logo=github)" />   \</a> \</p>
+
+## 🎓 Acknowledgements
+
+- [Meta Front-End Developer Professional Certificate](https://www.coursera.org/professional-certificates/meta-front-end-developer)
+- [Coursera](https://www.coursera.org/)
+- Meta for providing the learning resources and project requirements.
+
+---
+
+\<p align="center">   \<b>Made with ❤️ using React\</b> \</p>
+
+\<p align="center">   © 2026 Little Lemon Restaurant Project \</p>
