@@ -1,24 +1,24 @@
 const testimonials = [
   {
-    name: "Michael Caldwell",
+    name: "Salman Ahmed",
     image: "https://i.pravatar.cc/150?img=12",
     rating: 5,
     feedback: "This is the best Mediterranean food that I've ever had!",
   },
   {
-    name: "Alan Chen",
+    name: "Mohamed Ali",
     image: "https://i.pravatar.cc/150?img=11",
     rating: 5,
     feedback: "The cozy vibes and delicious food here are amazing!",
   },
   {
-    name: "Casey Lau",
+    name: "Ahmed Abdilahi",
     image: "https://i.pravatar.cc/150?img=47",
     rating: 5,
     feedback: "Little Lemon has the best flavor and texture!",
   },
   {
-    name: "John Rosenblum",
+    name: "Abdiqani Mohamed",
     image: "https://i.pravatar.cc/150?img=13",
     rating: 4,
     feedback: "Great food, welcoming staff, and cozy atmosphere.",
